@@ -1,0 +1,466 @@
+/*
+
+Xilinx Vivado v2019.1 (64-bit) [Major: 2019, Minor: 1]
+SW Build: 2552052 on Fri May 24 14:49:42 MDT 2019
+IP Build: 2548770 on Fri May 24 18:01:18 MDT 2019
+
+Process ID (PID): 37340
+License: Customer
+
+Current time: 	Wed Jan 01 21:36:21 CST 2025
+Time zone: 	China Standard Time (Asia/Shanghai)
+
+OS: Windows 10
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 16
+
+Screen size: 1920x1080
+Screen resolution (DPI): 125
+Available screens: 1
+Available disk space: 63 GB
+Default font: family=Dialog,name=Dialog,style=plain,size=15
+
+Java version: 	9.0.4 64-bit
+Java home: 	D:/vivado/Vivado/2019.1/tps/win64/jre9.0.4
+Java executable location: 	D:/vivado/Vivado/2019.1/tps/win64/jre9.0.4/bin/java.exe
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	Administrator
+User home directory: C:/Users/Administrator
+User working directory: C:/Users/Administrator/Desktop/finalcpu
+User country: 	CN
+User language: 	zh
+User locale: 	zh_CN
+
+RDI_BASEROOT: D:/vivado/Vivado
+HDI_APPROOT: D:/vivado/Vivado/2019.1
+RDI_DATADIR: D:/vivado/Vivado/2019.1/data
+RDI_BINDIR: D:/vivado/Vivado/2019.1/bin
+
+Vivado preferences file location: C:/Users/Administrator/AppData/Roaming/Xilinx/Vivado/2019.1/vivado.xml
+Vivado preferences directory: C:/Users/Administrator/AppData/Roaming/Xilinx/Vivado/2019.1/
+Vivado layouts directory: C:/Users/Administrator/AppData/Roaming/Xilinx/Vivado/2019.1/layouts
+PlanAhead jar file location: 	D:/vivado/Vivado/2019.1/lib/classes/planAhead.jar
+Vivado log file location: 	C:/Users/Administrator/Desktop/finalcpu/vivado.log
+Vivado journal file location: 	C:/Users/Administrator/Desktop/finalcpu/vivado.jou
+Engine tmp dir: 	C:/Users/Administrator/Desktop/finalcpu/.Xil/Vivado-37340-DESKTOP-SJL0K43
+
+Xilinx Environment Variables
+----------------------------
+XILINX: D:/vivado/Vivado/2019.1/ids_lite/ISE
+XILINX_DSP: D:/vivado/Vivado/2019.1/ids_lite/ISE
+XILINX_FOR_ALTIUM_OVERRIDE:  
+XILINX_PLANAHEAD: D:/vivado/Vivado/2019.1
+XILINX_SDK: D:/vivado/SDK/2019.1
+XILINX_VIVADO: D:/vivado/Vivado/2019.1
+XILINX_VIVADO_HLS: D:/vivado/Vivado/2019.1
+
+
+GUI allocated memory:	154 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 754 MB
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// TclEventType: PROJECT_OPEN_DIALOG
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 76 MB (+76837kb) [00:00:04]
+// [Engine Memory]: 626 MB (+504629kb) [00:00:04]
+// by (cl):  Open Project : addNotify
+// Opening Vivado Project: C:\Users\Administrator\Desktop\finalcpu\finalcpu.xpr. Version: Vivado v2019.1 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project C:/Users/Administrator/Desktop/finalcpu/finalcpu.xpr 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: open_project C:/Users/Administrator/Desktop/finalcpu/finalcpu.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified 
+// TclEventType: PROJECT_NEW
+// [Engine Memory]: 777 MB (+126326kb) [00:00:08]
+// [GUI Memory]: 96 MB (+17295kb) [00:00:08]
+// [GUI Memory]: 114 MB (+13820kb) [00:00:08]
+// [Engine Memory]: 843 MB (+27417kb) [00:00:09]
+// WARNING: HEventQueue.dispatchEvent() is taking  2213 ms.
+// Tcl Message: INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivado/Vivado/2019.1/data/ip'. 
+// HMemoryUtils.trashcanNow. Engine heap size: 879 MB. GUI used memory: 56 MB. Current time: 1/1/25, 9:36:24 PM CST
+// Tcl Message: open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:05 . Memory (MB): peak = 903.414 ; gain = 231.543 
+// Project name: finalcpu; location: C:/Users/Administrator/Desktop/finalcpu; part: xc7a35tcsg324-1
+// [Engine Memory]: 916 MB (+32317kb) [00:00:10]
+dismissDialog("Open Project"); // by (cl)
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed time: 39 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v)]", 2, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v)]", 3, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+// Elapsed time: 40 seconds
+selectCodeEditor("MYCPU.v", 369, 11); // cl (w, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v)]", 3, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 6, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), Regfile1 : Regfile (Regfile.v)]", 7, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), Regfile1 : Regfile (Regfile.v)]", 7, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectCodeEditor("Regfile.v", 366, 191); // cl (w, cl)
+selectCodeEditor("Regfile.v", 352, 155); // cl (w, cl)
+selectCodeEditor("Regfile.v", 284, 179); // cl (w, cl)
+selectCodeEditor("Regfile.v", 422, 160); // cl (w, cl)
+typeControlKey((HResource) null, "Regfile.v", 'c'); // cl (w, cl)
+// Elapsed time: 40 seconds
+selectCodeEditor("Regfile.v", 206, 95); // cl (w, cl)
+selectCodeEditor("Regfile.v", 96, 135); // cl (w, cl)
+// Elapsed time: 55 seconds
+selectCodeEditor("Regfile.v", 304, 250); // cl (w, cl)
+// Elapsed time: 192 seconds
+selectCodeEditor("Regfile.v", 414, 176); // cl (w, cl)
+selectCodeEditor("Regfile.v", 63, 102); // cl (w, cl)
+selectCodeEditor("Regfile.v", 388, 171); // cl (w, cl)
+selectCodeEditor("Regfile.v", 309, 102); // cl (w, cl)
+selectCodeEditor("Regfile.v", 361, 121); // cl (w, cl)
+selectCodeEditor("Regfile.v", 66, 119); // cl (w, cl)
+selectCodeEditor("Regfile.v", 427, 243); // cl (w, cl)
+selectCodeEditor("Regfile.v", 492, 129); // cl (w, cl)
+selectCodeEditor("Regfile.v", 460, 207); // cl (w, cl)
+// Elapsed time: 185 seconds
+selectCodeEditor("Regfile.v", 226, 228); // cl (w, cl)
+selectCodeEditor("Regfile.v", 251, 199); // cl (w, cl)
+// Elapsed time: 14 seconds
+selectCodeEditor("Regfile.v", 133, 177); // cl (w, cl)
+// Elapsed time: 10 seconds
+selectCodeEditor("Regfile.v", 100, 144); // cl (w, cl)
+selectCodeEditor("Regfile.v", 92, 243); // cl (w, cl)
+selectCodeEditor("Regfile.v", 104, 161); // cl (w, cl)
+selectCodeEditor("Regfile.v", 91, 149); // cl (w, cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("Regfile.v", 243, 155); // cl (w, cl)
+selectCodeEditor("Regfile.v", 510, 105); // cl (w, cl)
+// Elapsed time: 27 seconds
+selectCodeEditor("Regfile.v", 553, 145); // cl (w, cl)
+selectCodeEditor("Regfile.v", 294, 125); // cl (w, cl)
+// Elapsed time: 33 seconds
+selectCodeEditor("Regfile.v", 355, 277); // cl (w, cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("Regfile.v", 241, 218); // cl (w, cl)
+selectCodeEditor("Regfile.v", 315, 148); // cl (w, cl)
+// Elapsed time: 24 seconds
+selectCodeEditor("Regfile.v", 150, 173, false, true, false, false, false); // cl (w, cl) - Control Key
+selectCodeEditor("Regfile.v", 167, 172); // cl (w, cl)
+selectCodeEditor("Regfile.v", 174, 239); // cl (w, cl)
+selectCodeEditor("Regfile.v", 169, 241); // cl (w, cl)
+selectCodeEditor("Regfile.v", 209, 241); // cl (w, cl)
+selectCodeEditor("Regfile.v", 331, 172); // cl (w, cl)
+selectCodeEditor("Regfile.v", 164, 244); // cl (w, cl)
+selectCodeEditor("Regfile.v", 169, 238); // cl (w, cl)
+selectCodeEditor("Regfile.v", 165, 237); // cl (w, cl)
+typeControlKey((HResource) null, "Regfile.v", 'c'); // cl (w, cl)
+// Elapsed time: 53 seconds
+selectCodeEditor("Regfile.v", 506, 249); // cl (w, cl)
+// Elapsed time: 52 seconds
+selectCodeEditor("Regfile.v", 348, 249); // cl (w, cl)
+selectCodeEditor("Regfile.v", 435, 105); // cl (w, cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 40 seconds
+selectCodeEditor("Regfile.v", 81, 104); // cl (w, cl)
+selectCodeEditor("Regfile.v", 62, 103); // cl (w, cl)
+// Elapsed time: 11 seconds
+selectCodeEditor("Regfile.v", 274, 112); // cl (w, cl)
+selectCodeEditor("Regfile.v", 649, 100); // cl (w, cl)
+typeControlKey((HResource) null, "Regfile.v", 'c'); // cl (w, cl)
+selectCodeEditor("Regfile.v", 309, 171); // cl (w, cl)
+typeControlKey((HResource) null, "Regfile.v", 'v'); // cl (w, cl)
+selectCodeEditor("Regfile.v", 146, 201); // cl (w, cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// [GUI Memory]: 120 MB (+864kb) [00:15:53]
+selectCodeEditor("Regfile.v", 463, 285); // cl (w, cl)
+// Elapsed time: 12 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 6, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), IF_ID0 : IF_ID (IF_ID.v)]", 5, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), PC0 : PC (PC.v)]", 4, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 6, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 6, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectCodeEditor("ID.v", 196, 133); // cl (w, cl)
+// Elapsed time: 25 seconds
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // B
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // B
+// Elapsed time: 22 seconds
+selectCodeEditor("ID.v", 437, 153); // cl (w, cl)
+// Elapsed time: 11 seconds
+selectCodeEditor("ID.v", 532, 171); // cl (w, cl)
+selectCodeEditor("ID.v", 245, 75); // cl (w, cl)
+selectCodeEditor("ID.v", 338, 109); // cl (w, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Verilog]", 1, true); // B (F, cl) - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Verilog]", 1); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Verilog, defines.v]", 2, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, Verilog, defines.v]", 2, false, false, false, false, false, true); // B (F, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 941 MB. GUI used memory: 61 MB. Current time: 1/1/25, 9:53:38 PM CST
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 3); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 3); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 3); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 3); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 3); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 2); // k (j, cl)
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // B
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "ID.v", 1); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 2); // k (j, cl)
+selectCodeEditor("defines.v", 127, 127); // cl (w, cl)
+selectCodeEditor("defines.v", 125, 142); // cl (w, cl)
+selectCodeEditor("defines.v", 121, 144, false, false, false, false, true); // cl (w, cl) - Double Click
+selectCodeEditor("defines.v", 122, 151); // cl (w, cl)
+selectCodeEditor("defines.v", 99, 170); // cl (w, cl)
+selectCodeEditor("defines.v", 136, 180); // cl (w, cl)
+selectCodeEditor("defines.v", 105, 167); // cl (w, cl)
+selectCodeEditor("defines.v", 141, 187); // cl (w, cl)
+selectCodeEditor("defines.v", 96, 192); // cl (w, cl)
+selectCodeEditor("defines.v", 194, 201); // cl (w, cl)
+// Elapsed time: 83 seconds
+selectCodeEditor("defines.v", 227, 201); // cl (w, cl)
+// Elapsed time: 14 seconds
+selectCodeEditor("defines.v", 154, 146); // cl (w, cl)
+selectCodeEditor("defines.v", 141, 153); // cl (w, cl)
+selectCodeEditor("defines.v", 157, 146); // cl (w, cl)
+selectCodeEditor("defines.v", 205, 146); // cl (w, cl)
+selectCodeEditor("defines.v", 195, 196); // cl (w, cl)
+selectCodeEditor("defines.v", 165, 198); // cl (w, cl)
+selectCodeEditor("defines.v", 249, 201); // cl (w, cl)
+// Elapsed time: 29 seconds
+selectCodeEditor("defines.v", 140, 169); // cl (w, cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+selectCodeEditor("defines.v", 190, 199); // cl (w, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v)]", 3, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v)]", 3, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v)]", 3, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 4, true); // B (F, cl) - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v)]", 3); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), PC0 : PC (PC.v)]", 5, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), PC0 : PC (PC.v)]", 5, false, false, false, false, false, true); // B (F, cl) - Double Click
+// Elapsed time: 14 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 24); // B (F, cl)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1]", 25); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v)]", 27, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v)]", 27, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+selectCodeEditor("MCPU_tb.v", 353, 131); // cl (w, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v), MYCPU0 : MYCPU (MYCPU.v)]", 28, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v), MYCPU0 : MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 30, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v), MYCPU0 : MYCPU (MYCPU.v), CPU0 : CPU (CPU.v)]", 29, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v), MYCPU0 : MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 32, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v), MYCPU0 : MYCPU (MYCPU.v)]", 28, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v), MYCPU0 : MYCPU (MYCPU.v)]", 28, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v)]", 27, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v)]", 27, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+selectCodeEditor("MCPU_tb.v", 417, 133); // cl (w, cl)
+selectCodeEditor("MCPU_tb.v", 390, 159); // cl (w, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX_MEM0 : EX_MEM (EX_MEM.v)]", 11, false); // B (F, cl)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources]", 29); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources, utils_1, TCL, a.tcl]", 32, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources, utils_1, TCL, a.tcl]", 32, false, false, false, false, false, true); // B (F, cl) - Double Click
+// Tcl Command: 'rdi::info_commands {device::*}'
+// Tcl Command: 'rdi::info_commands {debug::*}'
+// Tcl Command: 'rdi::info_commands {*}'
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // B
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources, utils_1]", 30); // B (F, cl)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources]", 29); // B (F, cl)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 23); // B (F, cl)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 23); // B (F, cl)
+closeView(PAResourceOtoP.PAViews_CODE, "Code"); // B
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v)]", 27, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, MYCPU_tb (MCPU_tb.v)]", 27, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, Verilog]", 26); // B (F, cl)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources, sim_1, Verilog]", 26); // B (F, cl)
+selectCodeEditor("MCPU_tb.v", 234, 86); // cl (w, cl)
+selectCodeEditor("MCPU_tb.v", 313, 183); // cl (w, cl)
+typeControlKey((HResource) null, "MCPU_tb.v", 'c'); // cl (w, cl)
+// Elapsed time: 79 seconds
+selectCodeEditor("MCPU_tb.v", 310, 234); // cl (w, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v)]", 4, true); // B (F, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v)]", 4, true, false, false, false, false, true); // B (F, cl) - Double Click - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v)]", 4); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), MEM0 : MEM (MEM.v)]", 12, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), MEM0 : MEM (MEM.v)]", 12, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "MYCPU.v", 3); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "defines.v", 2); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "CPU.v", 6); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "MCPU_tb.v", 5); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "MEM.v", 7); // k (j, cl)
+// Elapsed time: 13 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX_MEM0 : EX_MEM (EX_MEM.v)]", 11, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX_MEM0 : EX_MEM (EX_MEM.v)]", 11, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 7, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID0 : ID (ID.v)]", 7, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), IF_ID0 : IF_ID (IF_ID.v)]", 6, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), IF_ID0 : IF_ID (IF_ID.v)]", 6, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), Regfile1 : Regfile (Regfile.v)]", 8, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), Regfile1 : Regfile (Regfile.v)]", 8, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID_EX0 : ID_EX (ID_EX.v)]", 9, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID_EX0 : ID_EX (ID_EX.v)]", 9, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX0 : EX (EX.v)]", 10, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX0 : EX (EX.v)]", 10, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX_MEM0 : EX_MEM (EX_MEM.v)]", 11, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), EX_MEM0 : EX_MEM (EX_MEM.v)]", 11, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), MEM0 : MEM (MEM.v)]", 12, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), MEM0 : MEM (MEM.v)]", 12, false, false, false, false, false, true); // B (F, cl) - Double Click
+// Elapsed time: 33 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID_EX0 : ID_EX (ID_EX.v)]", 9, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), ID_EX0 : ID_EX (ID_EX.v)]", 9, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), Regfile1 : Regfile (Regfile.v)]", 8, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), Regfile1 : Regfile (Regfile.v)]", 8, false, false, false, false, false, true); // B (F, cl) - Double Click
+// Elapsed time: 23 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), CPU0 : CPU (CPU.v), LLbit_reg0 : LLbit_reg (LLbit_reg.v)]", 17, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 21, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 21, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), DATARAM0 : DATARAM (DATARAM.v)]", 22, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 21, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 21, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), DATARAM0 : DATARAM (DATARAM.v)]", 22, false); // B (F, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), DATARAM0 : DATARAM (DATARAM.v)]", 22, false, false, false, false, false, true); // B (F, cl) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 21, false); // B (F, cl)
+// [GUI Memory]: 128 MB (+1314kb) [00:25:13]
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, MYCPU (MYCPU.v), INSTROM0 : INSTROM (INSTROM.v)]", 21, false, false, false, false, false, true); // B (F, cl) - Double Click
+// WARNING: HEventQueue.dispatchEvent() is taking  17562 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  28296 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 941 MB. GUI used memory: 69 MB. Current time: 1/1/25, 10:23:43 PM CST
+// HMemoryUtils.trashcanNow. Engine heap size: 941 MB. GUI used memory: 63 MB. Current time: 1/1/25, 10:53:43 PM CST
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1588 ms. Increasing delay to 4764 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 1503 ms. Increasing delay to 3000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  386894 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 941 MB. GUI used memory: 63 MB. Current time: 1/1/25, 11:26:28 PM CST
+// WARNING: HEventQueue.dispatchEvent() is taking  1149 ms.
+// Elapsed time: 5155 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 20, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// A (cl): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_NO, "No"); // a (A)
+// f (cl): Launch Runs: addNotify
+dismissDialog("Synthesis is Out-of-date"); // A (cl)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// 'cx' command handler elapsed time: 3 seconds
+// TclEventType: RUN_LAUNCH
+dismissDialog("Launch Runs"); // f (cl)
+// by (cl):  Generate Bitstream : addNotify
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 8 
+// Tcl Message: [Wed Jan  1 23:27:27 2025] Launched impl_1... Run output will be captured here: C:/Users/Administrator/Desktop/finalcpu/finalcpu.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // by (cl)
+// [Engine Memory]: 968 MB (+7372kb) [01:51:13]
+// HMemoryUtils.trashcanNow. Engine heap size: 968 MB. GUI used memory: 64 MB. Current time: 1/1/25, 11:27:28 PM CST
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// ah (cl): Bitstream Generation Completed: addNotify
+// Elapsed time: 58 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// bw (cl): Implementation is Out-of-date: addNotify
+selectButton(PAResourceQtoS.StaleRunDialog_YES, "Yes"); // a (bw)
+// by (cl):  Open Implemented Design : addNotify
+dismissDialog("Implementation is Out-of-date"); // bw (cl)
+// Tcl Message: open_run impl_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,049 MB. GUI used memory: 65 MB. Current time: 1/1/25, 11:28:28 PM CST
+// [Engine Memory]: 1,425 MB (+427568kb) [01:52:23]
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 1,769 MB. GUI used memory: 65 MB. Current time: 1/1/25, 11:28:39 PM CST
+// [Engine Memory]: 1,769 MB (+286496kb) [01:52:25]
+// [Engine Memory]: 1,920 MB (+65401kb) [01:52:25]
+// TclEventType: DESIGN_NEW
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgd elapsed time: 1.2s
+// Device: addNotify
+// DeviceView Instantiated
+// [GUI Memory]: 140 MB (+5946kb) [01:52:26]
+// WARNING: HEventQueue.dispatchEvent() is taking  1475 ms.
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: INFO: [Device 21-403] Loading part xc7a35tcsg324-1 INFO: [Netlist 29-17] Analyzing 239 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2019.1 INFO: [Project 1-570] Preparing netlist for logic optimization INFO: [Timing 38-478] Restoring timing data from binary archive. INFO: [Timing 38-479] Binary timing data restore complete. INFO: [Project 1-856] Restoring constraints from binary archive. INFO: [Project 1-853] Binary constraint restore complete. 
+// Tcl Message: Reading XDEF placement. Reading placer database... Reading XDEF routing. 
+// Tcl Message: Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.303 . Memory (MB): peak = 1802.602 ; gain = 0.000 
+// Tcl Message: Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.303 . Memory (MB): peak = 1802.602 ; gain = 0.000 Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1802.602 ; gain = 0.000 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 32 instances were transformed.   RAM128X1S => RAM128X1S (MUXF7, RAMS64E, RAMS64E): 32 instances  
+// TclEventType: DRC_ADDED
+// Device view-level: 0.0
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// Tcl Message: open_run: Time (s): cpu = 00:00:22 ; elapsed = 00:00:15 . Memory (MB): peak = 1975.652 ; gain = 1003.516 
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// [GUI Memory]: 148 MB (+1526kb) [01:52:27]
+// TclEventType: POWER_UPDATED
+// [GUI Memory]: 156 MB (+342kb) [01:52:28]
+// [GUI Memory]: 165 MB (+699kb) [01:52:28]
+// WARNING: HEventQueue.dispatchEvent() is taking  1376 ms.
+// TclEventType: TIMING_SUMMARY_UPDATED
+// 'dR' command handler elapsed time: 19 seconds
+// Device view-level: 0.1
+// Elapsed time: 18 seconds
+dismissDialog("Open Implemented Design"); // by (cl)
+// Device view-level: 0.0
+// [GUI Memory]: 177 MB (+4406kb) [01:52:47]
+// Elapsed time: 32 seconds
+collapseTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager]", 32); // u (O, cl)
+expandTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager]", 32); // u (O, cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager, Open Target]", 33, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HW_TARGET
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, "Auto Connect"); // ah (an, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HARDWARE_MANAGER
+// Tcl Command: 'rdi::info_commands get_hw_probes'
+// Tcl Command: 'load_features labtools'
+// TclEventType: LOAD_FEATURE
+// by (cl):  Open Hardware Manager : addNotify
+// TclEventType: HW_SESSION_OPEN
+// WARNING: HEventQueue.dispatchEvent() is taking  1164 ms.
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // v
+// Tcl Message: open_hw 
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET
+dismissDialog("Open Hardware Manager"); // by (cl)
+// Tcl Message: connect_hw_server 
+// Tcl Message: INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121 
+// by (cl):  Auto Connect : addNotify
+// Tcl Message: INFO: [Labtools 27-2222] Launching hw_server... 
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: INFO: [Labtools 27-2221] Launch Output:  ****** Xilinx hw_server v2019.1   **** Build date : May 24 2019 at 15:13:31     ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.   
+// TclEventType: HW_TARGET_CHANGE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_ADD
+// TclEventType: HW_TARGET_UPDATE
+// WARNING: HEventQueue.dispatchEvent() is taking  2837 ms.
+// Tcl Message: open_hw_target 
+// Tcl Message: INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/1234-tulA 
+// HMemoryUtils.trashcanNow. Engine heap size: 3,052 MB. GUI used memory: 117 MB. Current time: 1/1/25, 11:29:28 PM CST
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.FILE {C:/Users/Administrator/Desktop/finalcpu/finalcpu.runs/impl_1/MYCPU.bit} [get_hw_devices xc7a35t_0] 
+// Tcl Message: current_hw_device [get_hw_devices xc7a35t_0] 

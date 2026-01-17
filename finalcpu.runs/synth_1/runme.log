@@ -1,0 +1,177 @@
+
+*** Running vivado
+    with args -log MYCPU.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source MYCPU.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Dec  8 22:26:57 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source MYCPU.tcl -notrace
+Command: synth_design -top MYCPU -part xc7a35tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22852
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1026.676 ; gain = 467.355
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'MYCPU' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:4]
+INFO: [Synth 8-6157] synthesizing module 'CPU' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/CPU.v:4]
+INFO: [Synth 8-6157] synthesizing module 'PC' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/PC.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/PC.v:4]
+INFO: [Synth 8-6157] synthesizing module 'IF_ID' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/IF_ID.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'IF_ID' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/IF_ID.v:4]
+INFO: [Synth 8-6157] synthesizing module 'ID' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/ID.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ID' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/ID.v:4]
+INFO: [Synth 8-6157] synthesizing module 'Regfile' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/Regfile.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'Regfile' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/Regfile.v:4]
+INFO: [Synth 8-6157] synthesizing module 'ID_EX' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/ID_EX.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'ID_EX' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/ID_EX.v:5]
+INFO: [Synth 8-6157] synthesizing module 'EX' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/EX.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'EX' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/EX.v:5]
+INFO: [Synth 8-6157] synthesizing module 'EX_MEM' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/EX_MEM.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'EX_MEM' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/EX_MEM.v:5]
+INFO: [Synth 8-6157] synthesizing module 'MEM' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:5]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:103]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:129]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:199]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:222]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:254]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:300]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:326]
+INFO: [Synth 8-6155] done synthesizing module 'MEM' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM.v:5]
+WARNING: [Synth 8-689] width (4) of port connection 'mem_ce_o' does not match port width (1) of module 'MEM' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/CPU.v:409]
+INFO: [Synth 8-6157] synthesizing module 'MEM_WB' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM_WB.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'MEM_WB' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MEM_WB.v:5]
+INFO: [Synth 8-6157] synthesizing module 'HILO' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/HIOL.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'HILO' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/HIOL.v:5]
+INFO: [Synth 8-6157] synthesizing module 'Ctrl' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/Ctrl.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Ctrl' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/Ctrl.v:5]
+INFO: [Synth 8-6157] synthesizing module 'DIV' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/DIV.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'DIV' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/DIV.v:5]
+INFO: [Synth 8-6157] synthesizing module 'LLbit_reg' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/LLbit_reg.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'LLbit_reg' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/LLbit_reg.v:5]
+INFO: [Synth 8-6157] synthesizing module 'top_led_dynamic' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/top_led_dynamic.v:2]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/top_led_dynamic.v:42]
+INFO: [Synth 8-226] default block is never used [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/top_led_dynamic.v:67]
+INFO: [Synth 8-6155] done synthesizing module 'top_led_dynamic' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/top_led_dynamic.v:2]
+INFO: [Synth 8-6157] synthesizing module 'SHOW_ON_LED' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/SHOW_ON_LED.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'SHOW_ON_LED' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/SHOW_ON_LED.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'CPU' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/CPU.v:4]
+WARNING: [Synth 8-689] width (1) of port connection 'ram_ce_o' does not match port width (4) of module 'CPU' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:41]
+WARNING: [Synth 8-7071] port 'ins1' of module 'CPU' is unconnected for instance 'CPU0' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:28]
+WARNING: [Synth 8-7071] port 'ins2' of module 'CPU' is unconnected for instance 'CPU0' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:28]
+WARNING: [Synth 8-7023] instance 'CPU0' of module 'CPU' has 19 connections declared, but only 17 given [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:28]
+INFO: [Synth 8-6157] synthesizing module 'INSTROM' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/INSTROM.v:5]
+INFO: [Synth 8-3876] $readmem data file 'inst_rom.data' is read successfully [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/INSTROM.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'INSTROM' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/INSTROM.v:5]
+WARNING: [Synth 8-7071] port 'ins' of module 'INSTROM' is unconnected for instance 'INSTROM0' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:50]
+WARNING: [Synth 8-7023] instance 'INSTROM0' of module 'INSTROM' has 4 connections declared, but only 3 given [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:50]
+INFO: [Synth 8-6157] synthesizing module 'DATARAM' [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/DATARAM.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'DATARAM' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/DATARAM.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'MYCPU' (0#1) [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/MYCPU.v:4]
+WARNING: [Synth 8-6014] Unused sequential element temp_op1_reg was removed.  [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/DIV.v:45]
+WARNING: [Synth 8-6014] Unused sequential element temp_op2_reg was removed.  [D:/大三作业/计组课设/系统硬件设计/finalcpu/finalcpu.srcs/sources_1/new/DIV.v:50]
+WARNING: [Synth 8-7129] Port addr[31] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module DATARAM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[31] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module INSTROM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[31] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[30] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[29] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[28] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[27] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[26] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[25] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[24] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[23] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[22] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[21] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[20] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[19] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[18] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[17] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port alu_r[16] in module SHOW_ON_LED is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst in module top_led_dynamic is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module top_led_dynamic is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[3] in module MEM_WB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[2] in module MEM_WB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[1] in module MEM_WB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[0] in module MEM_WB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[5] in module EX_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[2] in module EX_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[1] in module EX_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[0] in module EX_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[31] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[30] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[29] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[28] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[27] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[26] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[25] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[24] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[23] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[22] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[21] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[20] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[19] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[18] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[17] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inst_i[16] in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port is_in_delayslot_i in module EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[5] in module ID_EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[4] in module ID_EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[1] in module ID_EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[0] in module ID_EX is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module Regfile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[5] in module IF_ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[4] in module IF_ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[3] in module IF_ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[0] in module IF_ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[5] in module PC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[4] in module PC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[3] in module PC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[2] in module PC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stall[1] in module PC is either unconnected or has no load

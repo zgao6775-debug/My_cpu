@@ -1,0 +1,28 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../finalcpu.srcs/sources_1/new/CPU.v" \
+"../../../../finalcpu.srcs/sources_1/new/Ctrl.v" \
+"../../../../finalcpu.srcs/sources_1/new/DATARAM.v" \
+"../../../../finalcpu.srcs/sources_1/new/DIV.v" \
+"../../../../finalcpu.srcs/sources_1/new/EX.v" \
+"../../../../finalcpu.srcs/sources_1/new/EX_MEM.v" \
+"../../../../finalcpu.srcs/sources_1/new/HIOL.v" \
+"../../../../finalcpu.srcs/sources_1/new/ID.v" \
+"../../../../finalcpu.srcs/sources_1/new/ID_EX.v" \
+"../../../../finalcpu.srcs/sources_1/new/IF_ID.v" \
+"../../../../finalcpu.srcs/sources_1/new/INSTROM.v" \
+"../../../../finalcpu.srcs/sources_1/new/LLbit_reg.v" \
+"../../../../finalcpu.srcs/sources_1/new/MEM.v" \
+"../../../../finalcpu.srcs/sources_1/new/MEM_WB.v" \
+"../../../../finalcpu.srcs/sources_1/new/MYCPU.v" \
+"../../../../finalcpu.srcs/sources_1/new/PC.v" \
+"../../../../finalcpu.srcs/sources_1/new/Regfile.v" \
+"../../../../finalcpu.srcs/sources_1/new/SHOW_ON_LED.v" \
+"../../../../finalcpu.srcs/sources_1/new/top_led_dynamic.v" \
+"../../../../finalcpu.srcs/sources_1/new/MCPU_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

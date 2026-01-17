@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Wed Jan  8 08:44:51 2025
+# Process ID: 6896
+# Current directory: C:/Users/qifeng/Desktop/finalcpu
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7568 C:\Users\qifeng\Desktop\finalcpu\finalcpu.xpr
+# Log file: C:/Users/qifeng/Desktop/finalcpu/vivado.log
+# Journal file: C:/Users/qifeng/Desktop/finalcpu\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/qifeng/Desktop/finalcpu/finalcpu.xpr
+update_compile_order -fileset sources_1
+open_run impl_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
